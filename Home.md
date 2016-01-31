@@ -4,5 +4,5 @@
 
 * [Add](Add)
 * [Edit, Delete](Edit-Delete)
-* [Check-in](Checkin)
+* [Check-in](Check-in)
 
