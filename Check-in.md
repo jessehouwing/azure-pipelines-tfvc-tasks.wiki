@@ -4,6 +4,7 @@ The check-in tasks performs a TFVC checkin operation and will automatically dete
 * **I understand** - if your build system dived into an endless loop, uses up all your build minutes or destroys your source tree by accident. You've signaled you understand this risk, the task won't work without this consent.
 Configuration
 * **Files to check in** - specify one or more paths, separated by `;` or newline. While wildcards (`?`, `*`) are supported, they're not the same as the minimatch patterns used by other build tasks and do **not** support the recursive wildcard `**`.
+<br/><br/>Example: `$/MyTeamproject/Main/*.cs`<br/><br/>
 * **Recursion** - controls whether you'll be checking in just the current folder/file (None), one level below the selected path (One Level) or all levels below the selected path (Full).
 * **Check-in comment** - The comment which will show up in the source control history for this changeset.
 
