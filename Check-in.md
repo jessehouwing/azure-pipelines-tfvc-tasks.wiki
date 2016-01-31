@@ -1,5 +1,3 @@
-# Checkin
-
 The check-in tasks performs a TFVC checkin operation and will automatically detect all edits and deletes you've made to your `$(Build.SourcesDirectory)`, optionally scoped to a specific path. It's able to by-pass your checkin policies and can optionally suppress a CI build by adding a specific comment.
 
 ### Consent
