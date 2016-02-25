@@ -2,11 +2,19 @@ The check-in tasks performs a TFVC checkin operation and will automatically dete
 
 ### Consent
 * **I understand** - if your build system dived into an endless loop, uses up all your build minutes or destroys your source tree by accident. You've signaled you understand this risk, the task won't work without this consent.
-Configuration
+
+
+### Configuration
 * **Files to check in** - specify one or more paths, separated by `;` or newline. While wildcards (`?`, `*`) are supported, they're not the same as the minimatch patterns used by other build tasks and do **not** support the recursive wildcard `**`. 
 <br/><br/>Example: `$/MyTeamproject/Main/*.cs`<br/><br/>
 * **Recursion** - controls whether you'll be checking in just the current folder/file (None), one level below the selected path (One Level) or all levels below the selected path (Full).
 * **Check-in comment** - The comment which will show up in the source control history for this changeset.
+
+### Configuration
+* **Adds** - Scans for added files in the workspace and adds that change to the list of pending changes. 
+* **Deletes** - Scans for deleted files in the workspace and adds that change to the list of pending changes.
+
+**Note** These options always take the `.tfignore` file into account.
 
 ### Notes
 * **Notes** - specify one or more checkin notes using the following format `Name=Value` or `Name:Value` separated by `;` or newline.
