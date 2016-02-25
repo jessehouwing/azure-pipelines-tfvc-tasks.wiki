@@ -11,6 +11,7 @@ The check-in tasks performs a TFVC checkin operation and will automatically dete
 * **Check-in comment** - The comment which will show up in the source control history for this changeset.
 
 ### Auto-detect changes
+* **Edits** - Are always detected and this cannot be turned off.
 * **Adds** - Scans for added files in the workspace and adds that change to the list of pending changes. 
 * **Deletes** - Scans for deleted files in the workspace and adds that change to the list of pending changes.
 
