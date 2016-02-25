@@ -10,7 +10,7 @@ The check-in tasks performs a TFVC checkin operation and will automatically dete
 * **Recursion** - controls whether you'll be checking in just the current folder/file (None), one level below the selected path (One Level) or all levels below the selected path (Full).
 * **Check-in comment** - The comment which will show up in the source control history for this changeset.
 
-### Configuration
+### Auto-detect changes
 * **Adds** - Scans for added files in the workspace and adds that change to the list of pending changes. 
 * **Deletes** - Scans for deleted files in the workspace and adds that change to the list of pending changes.
 
