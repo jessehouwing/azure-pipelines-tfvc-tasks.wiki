@@ -16,7 +16,7 @@ The reason why I'm reluctant, is that changing your sources during the build has
   * Source Server support, 
   * Intellitrace 
   * and Test Impact Analysis among other features.
- * Since your scripts change files, features such as Incremental builds won't work. They'll always have to rebuild the projects, since there are always modified files. This is especially so when you use tasks to patch the AssemblyVersion attribute. This will slow down your builds slow down the feedback cycle as a result.
+ * Since your scripts change files, features such as Incremental builds won't work. They'll always have to rebuild the projects, since there are always modified files. This is especially so when you use tasks to patch the `AssemblyVersion` attribute. This will slow down your builds and which in turn slows down the feedback cycle.
 
 So, now I hope you understand this is a bad idea and you may wonder why I chose to build these tasks anyway.
 
