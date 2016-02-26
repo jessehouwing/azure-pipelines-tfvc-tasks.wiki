@@ -1,4 +1,4 @@
-Unlike edits and deletes, additions aren't automatically checked in, they need to be signaled before they'll be picked up by the Check-in task. Adding them is simple, just specify the paths you want included and they'll be added to the list.
+When you've made changes to the local workspace, but want to revert them to their original state, you can use the undo task. Often added at the end of a build workflow that changes items in source control to revert the workspace to it's original state should anything go wrong.
 
 ### Configuration
 * **Files to undo** - specify one or more paths, separated by `;` or newline. While wildcards (`?`, `*`) are supported, they're not the same as the minimatch patterns used by other build task and do **not** support the recursive wildcard `**`.<br/><br/>Example: `$/MyTeamproject/Main/AssemblyInfo.cs`<br/><br/>
