@@ -9,9 +9,7 @@ So, please take note:
 > <br/> Unless that's the only thing your build definition does.
 > <br/> In these cases it should not build your sources and produce your shipping artifacts.
 
-## Install the VSTS Extension tasks to you account
 
-You can find the latest stable version of the VSTS Extension tasks on the [Visual Studio Marketplace](https://marketplace.visualstudio.com/items?itemName=jessehouwing.jessehouwing-vsts-tfvc-tasks).
 
 ### A little more background information
 The reason why I'm reluctant, is that changing your sources during the build has impact on other features of the Visual Studio Team Services platform. 
@@ -24,6 +22,9 @@ The reason why I'm reluctant, is that changing your sources during the build has
 
 So, now I hope you understand this is a bad idea and you may wonder why I chose to build these tasks anyway.
 
+## Install the VSTS Extension tasks to you account
+
+You can find the latest stable version of the VSTS Extension tasks on the [Visual Studio Marketplace](https://marketplace.visualstudio.com/items?itemName=jessehouwing.jessehouwing-vsts-tfvc-tasks).
 
 ## Currently supported operations
 
