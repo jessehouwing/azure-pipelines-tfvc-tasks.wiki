@@ -12,7 +12,7 @@ So, please take note:
 ### A little more background information
 The reason why I'm reluctant, is that changing your sources during the build has impact on other features of the Visual Studio Team Services platform. 
  * As your code is being built, certain artifacts are generated, such as your debug symbols, test results, code coverage etc. And these artifacts are associated with the Changeset number of the build. This may break or cause problems with    
-  * Remote Ddebugging, 
+  * Remote Debugging, 
   * Source Server support, 
   * Intellitrace 
   * and Test Impact Analysis among other features.
@@ -27,4 +27,4 @@ So, now I hope you understand this is a bad idea and you may wonder why I chose 
 * [Edit](Edit)
 * [Delete](Delete)
 * [Check-in](Check-in)
-* [Undo](Undo) - Coming soon
+* [Undo](Undo)
