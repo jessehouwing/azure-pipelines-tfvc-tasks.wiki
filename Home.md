@@ -9,6 +9,10 @@ So, please take note:
 > <br/> Unless that's the only thing your build definition does.
 > <br/> In these cases it should not build your sources and produce your shipping artifacts.
 
+## Install the VSTS Extension tasks to you account
+
+You can find the latest stable version of the VSTS Extension tasks on the [Visual Studio Marketplace](https://marketplace.visualstudio.com/items?itemName=jessehouwing.jessehouwing-vsts-tfvc-tasks).
+
 ### A little more background information
 The reason why I'm reluctant, is that changing your sources during the build has impact on other features of the Visual Studio Team Services platform. 
  * As your code is being built, certain artifacts are generated, such as your debug symbols, test results, code coverage etc. And these artifacts are associated with the Changeset number of the build. This may break or cause problems with    
