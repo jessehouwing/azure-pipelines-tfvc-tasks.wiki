@@ -22,9 +22,13 @@ The reason why I'm reluctant, is that changing your sources during the build has
 
 So, now I hope you understand this is a bad idea and you may wonder why I chose to build these tasks anyway.
 
-## Install the VSTS Extension tasks to you account
+## Install the TFVC tasks to you account or TFS 2015 update 2
 
 You can find the latest stable version of the VSTS Extension tasks on the [Visual Studio Marketplace](https://marketplace.visualstudio.com/items?itemName=jessehouwing.jessehouwing-vsts-tfvc-tasks).
+
+## Install the TFVC tasks to TFS 2015 RTM or Update 1
+
+[Follow these steps](https://github.com/jessehouwing/vsts-tfvc-tasks/wiki/Install-on-TFS-2015) to install the TFVC tasks on your TFS server.
 
 ## Currently supported operations
 
