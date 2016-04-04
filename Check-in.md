@@ -9,6 +9,7 @@ The check-in tasks performs a TFVC checkin operation and will automatically dete
 <br/><br/>Example: `$/MyTeamproject/Main/*.cs`<br/><br/>
 * **Recursion** - controls whether you'll be checking in just the current folder/file (None), one level below the selected path (One Level) or all levels below the selected path (Full).
 * **Check-in comment** - The comment which will show up in the source control history for this changeset.
+* **Skip gated build** - Will sip the checkin when the build is a gated build.
 
 ### Auto-detect changes
 * **Edits** - Are always detected and this cannot be turned off.
