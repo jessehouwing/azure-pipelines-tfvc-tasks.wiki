@@ -9,11 +9,13 @@ copy .\vsts-tfvc-shared\*.psm1 .\vsts-tfvc-tasks\vsts-tfvc-add
 copy .\vsts-tfvc-shared\*.psm1 .\vsts-tfvc-tasks\vsts-tfvc-delete
 copy .\vsts-tfvc-shared\*.psm1 .\vsts-tfvc-tasks\vsts-tfvc-undo
 copy .\vsts-tfvc-shared\*.psm1 .\vsts-tfvc-tasks\vsts-tfvc-checkin
+copy .\vsts-tfvc-shared\*.psm1 .\vsts-tfvc-tasks\vsts-tfvc-updateshelveset
 
 Tfx build tasks upload --task-root .\vsts-tfvc-tasks\vsts-tfvc-add --auth-type basic --service-url https://yourserver/collection
 Tfx build tasks upload --task-root .\vsts-tfvc-tasks\vsts-tfvc-delete --auth-type basic --service-url https://yourserver/collection
 Tfx build tasks upload --task-root .\vsts-tfvc-tasks\vsts-tfvc-undo --auth-type basic --service-url https://yourserver/collection
 Tfx build tasks upload --task-root .\vsts-tfvc-tasks\vsts-tfvc-checkin --auth-type basic --service-url https://yourserver/collection
+Tfx build tasks upload --task-root .\vsts-tfvc-tasks\vsts-tfvc-updateshelveset --auth-type basic --service-url https://yourserver/collection
 ```
 
 Due to the way I develop and deploy these tasks you may need to edit the task.json and update the version number.
