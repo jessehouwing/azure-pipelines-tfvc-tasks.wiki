@@ -1,0 +1,11 @@
+* [Home](https://github.com/jessehouwing/vsts-tfvc-tasks/wiki)
+* Tasks
+ * [Add](https://github.com/jessehouwing/vsts-tfvc-tasks/wiki/Add)
+ * [Check-in](https://github.com/jessehouwing/vsts-tfvc-tasks/wiki/Check-in)
+ * [Delete](https://github.com/jessehouwing/vsts-tfvc-tasks/wiki/Delete)
+ * [Edit](https://github.com/jessehouwing/vsts-tfvc-tasks/wiki/Edit)
+ * [Undo](https://github.com/jessehouwing/vsts-tfvc-tasks/wiki/Undo)
+ * [Update Gated](https://github.com/jessehouwing/vsts-tfvc-tasks/wiki/Shelve)
+* Hot-to
+ * [File an issue](https://github.com/jessehouwing/vsts-tfvc-tasks/wiki/How-to-file-an-issue)
+ * [Install on TFS 2015](https://github.com/jessehouwing/vsts-tfvc-tasks/wiki/Install-on-TFS-2015)
