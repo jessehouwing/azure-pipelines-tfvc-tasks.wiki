@@ -1,4 +1,4 @@
-### ![Icon](https://github.com/jessehouwing/vsts-tfvc-tasks/blob/master/extension/Images/extension-icon.png) Introduction
+### Introduction
 The primary reason I built these, is to help clients migrate from customized XAML builds to the new build system with minimal impact. I'd rather have them fix their mistakes in the new system, than delay their move by fixing it in the XAML workflows.
 
 The secondary reason I built these, is to provide ways to schedule changes to sources automatically. You may have a manual build trigger which updates all the version numbers and checks in the changed files, which in turn triggers a CI build to build the code. By using this two-stage approach, your build and symbols will be associated with the correct changeset and you won't have the issues described before.
