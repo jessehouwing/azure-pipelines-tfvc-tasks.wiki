@@ -1,3 +1,5 @@
+![Icon](https://github.com/jessehouwing/vsts-tfvc-tasks/blob/master/extension/Images/extension-icon.png)
+
 * [Home](https://github.com/jessehouwing/vsts-tfvc-tasks/wiki)
 * Tasks
  * [Add](https://github.com/jessehouwing/vsts-tfvc-tasks/wiki/Add)
