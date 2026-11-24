@@ -5,6 +5,7 @@
  * [Add](https://github.com/jessehouwing/vsts-tfvc-tasks/wiki/Add)
  * [Check-in](https://github.com/jessehouwing/vsts-tfvc-tasks/wiki/Check-in)
  * [Delete](https://github.com/jessehouwing/vsts-tfvc-tasks/wiki/Delete)
+ * [Do not sync sources](https://github.com/jessehouwing/azure-pipelines-tfvc-tasks/wiki/DontSync)
  * [Edit](https://github.com/jessehouwing/vsts-tfvc-tasks/wiki/Edit)
  * [Undo](https://github.com/jessehouwing/vsts-tfvc-tasks/wiki/Undo)
  * [Update Gated](https://github.com/jessehouwing/vsts-tfvc-tasks/wiki/Shelve)
